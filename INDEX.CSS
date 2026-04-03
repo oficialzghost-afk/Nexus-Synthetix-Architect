@@ -9,11 +9,11 @@
   --muted: #7f8794;
   --muted-2: rgba(255, 255, 255, 0.25);
   --white: #ffffff;
-  --accent: #f59e0b;
-  --accent-dark: #b45309;
+  --accent: #3b82f6;
+  --accent-dark: #1d4ed8;
   --green: #22c55e;
   --red: #ef4444;
-  --shadow: 0 0 60px rgba(245, 158, 11, 0.08);
+  --shadow: 0 0 60px rgba(59, 130, 246, 0.08);
   --radius: 24px;
   --radius-lg: 36px;
 }
@@ -37,7 +37,7 @@ body {
 }
 
 ::selection {
-  background: rgba(245, 158, 11, 0.35);
+  background: rgba(59, 130, 246, 0.35);
   color: #000;
 }
 
@@ -59,7 +59,7 @@ body {
   pointer-events: none;
   z-index: 110;
   padding: 16px 28px;
-  border: 1px solid rgba(245, 158, 11, 0.45);
+  border: 1px solid rgba(59, 130, 246, 0.45);
   border-radius: 18px;
   background: rgba(0, 0, 0, 0.95);
   color: var(--accent);
@@ -67,7 +67,7 @@ body {
   font-weight: 900;
   letter-spacing: 0.3em;
   text-transform: uppercase;
-  box-shadow: 0 0 50px rgba(245, 158, 11, 0.15);
+  box-shadow: 0 0 50px rgba(59, 130, 246, 0.15);
   transition: 0.35s ease;
 }
 
@@ -192,7 +192,7 @@ body {
 }
 
 .btn-outline:hover {
-  border-color: rgba(245, 158, 11, 0.4);
+  border-color: rgba(59, 130, 246, 0.4);
   box-shadow: 0 0 30px rgba(255, 255, 255, 0.04);
 }
 
@@ -219,7 +219,7 @@ body {
   transform: translateX(-50%);
   width: min(1000px, 90vw);
   height: 620px;
-  background: rgba(245, 158, 11, 0.07);
+  background: rgba(59, 130, 246, 0.07);
   filter: blur(120px);
   border-radius: 999px;
   pointer-events: none;
@@ -242,7 +242,7 @@ body {
 }
 
 .hero h1 span {
-  background: linear-gradient(180deg, #fbbf24 0%, #92400e 100%);
+  background: linear-gradient(180deg, #60a5fa 0%, #1e40af 100%);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -275,7 +275,7 @@ body {
 }
 
 .card:hover {
-  border-color: rgba(245, 158, 11, 0.2);
+  border-color: rgba(59, 130, 246, 0.2);
   transform: translateY(-2px);
 }
 
@@ -538,8 +538,8 @@ body {
 }
 
 .file-item.active {
-  background: rgba(245, 158, 11, 0.1);
-  border-color: rgba(245, 158, 11, 0.36);
+  background: rgba(59, 130, 246, 0.1);
+  border-color: rgba(59, 130, 246, 0.36);
   color: var(--accent);
   box-shadow: var(--shadow);
 }
@@ -697,7 +697,7 @@ body {
 }
 
 .prompt-input-wrap:focus-within {
-  border-color: rgba(245, 158, 11, 0.45);
+  border-color: rgba(59, 130, 246, 0.45);
 }
 
 .prompt-input-wrap svg {
@@ -729,7 +729,7 @@ body {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(245, 158, 11, 0.3);
+  background: rgba(59, 130, 246, 0.3);
 }
 
 @keyframes spin {
