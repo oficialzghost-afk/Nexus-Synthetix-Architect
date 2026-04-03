@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus Core v3</title>
+  <link rel="stylesheet" href="INDEX.CSS" />
+</head>
+<body>
+  <div id="notification" class="notification"></div>
+
+  <nav id="navbar" class="navbar">
+    <div class="container nav-inner">
+      <div class="brand" id="scrollTopBtn">
+        <div class="brand-logo">N</div>
+        <span class="brand-text">Nexus <span>Prestige</span></span>
+      </div>
+
+      <div class="nav-actions">
+        <div class="api-indicator">
+          <span id="apiDot" class="dot online"></span>
+          <span id="apiMessage">Pronto para Trabalho</span>
+        </div>
+        <button id="openModalBtn" class="btn btn-outline">Ativar Workspace</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow"></div>
+
+      <div class="container hero-content">
+        <h1>Nexus <span>Core</span> v3</h1>
+        <p>
+          O motor de síntese está integrado. A arquitetura está pronta para
+          processar documentações de alta densidade e gerar código escalável.
+        </p>
+
+        <div class="hero-cards">
+          <article class="card">
+            <div class="card-icon">
+              <i data-lucide="shield-check"></i>
+            </div>
+            <h3>Segurança</h3>
+            <p>Camadas de criptografia em repouso.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">
+              <i data-lucide="zap"></i>
+            </div>
+            <h3>Performance</h3>
+            <p>Ciclos de síntese sub-segundo.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">
+              <i data-lucide="database"></i>
+            </div>
+            <h3>Persistência</h3>
+            <p>Contexto inteligente do projeto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="workspace">
+      <header class="workspace-toolbar">
+        <div class="workspace-left">
+          <div class="status-badge">
+            <span class="status-light"></span>
+            <h3>Workspace Ativo</h3>
+          </div>
+
+          <div class="toolbar-divider"></div>
+
+          <div class="toolbar-status">
+            <i data-lucide="activity"></i>
+            <span id="apiMessageToolbar">Status API: Pronto para Trabalho</span>
+          </div>
+        </div>
+
+        <button id="closeModalBtn" class="icon-btn" aria-label="Fechar">
+          <i data-lucide="x"></i>
+        </button>
+      </header>
+
+      <div class="workspace-body">
+        <aside class="panel explorer-panel">
+          <div class="panel-header project-header">
+            <div class="label">Identificador</div>
+            <input id="projectNameInput" class="project-name-input" value="NEXUS_ALPHA_PRO" />
+          </div>
+
+          <div class="panel-content">
+            <div class="files-header">
+              <span>Arquivos Gerados</span>
+              <i data-lucide="folder-open"></i>
+            </div>
+
+            <div id="fileList" class="file-list"></div>
+          </div>
+        </aside>
+
+        <section class="panel docs-panel">
+          <div class="panel-header docs-header">
+            <h4>
+              <i data-lucide="file-spreadsheet"></i>
+              Regras do Motor
+            </h4>
+            <span id="docsCounter">0 / 5000</span>
+          </div>
+
+          <div class="panel-content docs-content">
+            <textarea
+              id="projectDocsTextarea"
+              placeholder="Cole aqui a documentação técnica ou regras de negócio para a IA processar..."
+            >Defina aqui os requisitos técnicos...</textarea>
+          </div>
+        </section>
+
+        <section class="panel editor-panel">
+          <div class="editor-topbar">
+            <div class="editor-file-meta">
+              <span class="editor-dot"></span>
+              <span id="activeFileName">README.md</span>
+            </div>
+
+            <button id="copyFileBtn" class="icon-btn" aria-label="Copiar arquivo">
+              <i data-lucide="copy"></i>
+            </button>
+          </div>
+
+          <div class="editor-body">
+            <div id="loadingOverlay" class="loading-overlay hidden">
+              <div class="loader-ring">
+                <i data-lucide="loader-circle"></i>
+              </div>
+              <div class="loading-text">
+                <strong>Sintetizando Dados</strong>
+                <span id="loadingMessage">Aguarde...</span>
+              </div>
+            </div>
+
+            <textarea id="editorTextarea" spellcheck="false"></textarea>
+          </div>
+
+          <div class="editor-footer">
+            <form id="aiForm" class="prompt-form">
+              <div class="prompt-input-wrap">
+                <i data-lucide="terminal"></i>
+                <input
+                  id="aiPromptInput"
+                  type="text"
+                  placeholder="Comando de síntese: 'Crie o backend para estas regras'..."
+                />
+              </div>
+
+              <button id="executeBtn" type="submit" class="btn btn-primary">
+                EXECUTAR
+              </button>
+            </form>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="INDEX.JS"></script>
+</body>
+</html>
