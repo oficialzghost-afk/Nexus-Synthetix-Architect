@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <link href="https://media.base44.com/images/public/69d056033d0a78fa1e755eb6/06012d160_logo.png" rel="icon" type="image/svg+xml"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <link href="/manifest.json" rel="manifest"/>
+  <title>
+   Sedimento
+  </title>
+  <script crossorigin="" src="/assets/index-BuD7gCWC.js" type="module">
+  </script>
+  <link crossorigin="" href="/assets/index-Cg6pmSuw.css" rel="stylesheet"/>
+  <script type="module">
+   if (window.self === window.top) {
+  let lastPath = "";
+  function getPageNameFromPath(path) {
+    const segments = path.split("/").filter(Boolean);
+    return segments[0] || null;
+  }
+  function trackPageView() {
+    const path = window.location.pathname;
+    if (path === lastPath) return;
+    lastPath = path;
+    const pageName = getPageNameFromPath(path) || "home";
+    const appId = "69d056033d0a78fa1e755eb6";
+    if (!appId) return;
+    fetch(`/app-logs/${appId}/log-user-in-app/${pageName}`, {
+      method: "POST",
+    }).catch(() => {});
+  }
+  const originalPushState = history.pushState.bind(history);
+  history.pushState = function (...args) {
+    originalPushState(...args);
+    trackPageView();
+  };
+  const originalReplaceState = history.replaceState.bind(history);
+  history.replaceState = function (...args) {
+    originalReplaceState(...args);
+    trackPageView();
+  };
+  window.addEventListener("popstate", trackPageView);
+  trackPageView();
+}
+  </script>
+  <meta content="A curated marketplace for artisanal goods, where every object is treated as a piece of architectural history." name="description"/>
+  <meta content="Sedimento" property="og:title"/>
+  <meta content="A curated marketplace for artisanal goods, where every object is treated as a piece of architectural history." property="og:description"/>
+  <meta content="https://media.base44.com/images/public/69d056033d0a78fa1e755eb6/06012d160_logo.png/v1/fill/w_1200,h_630/06012d160_logo.png" property="og:image"/>
+  <meta content="https://sedimento-curated-goods.base44.app" property="og:url"/>
+  <meta content="website" property="og:type"/>
+  <meta content="Sedimento" property="og:site_name"/>
+  <meta content="Sedimento" name="twitter:title"/>
+  <meta content="A curated marketplace for artisanal goods, where every object is treated as a piece of architectural history." name="twitter:description"/>
+  <meta content="https://media.base44.com/images/public/69d056033d0a78fa1e755eb6/06012d160_logo.png/v1/fill/w_1200,h_630/06012d160_logo.png" name="twitter:image"/>
+  <meta content="summary_large_image" name="twitter:card"/>
+  <meta content="https://sedimento-curated-goods.base44.app" name="twitter:url"/>
+  <meta content="yes" name="mobile-web-app-capable"/>
+  <meta content="black" name="apple-mobile-web-app-status-bar-style"/>
+  <meta content="Sedimento" name="apple-mobile-web-app-title"/>
+  <meta content="noindex, nofollow" name="robots"/>
+  <script async="true" data-app-id="69d056033d0a78fa1e755eb6" data-platform-url="https://app.base44.com" src="/static/js/badge.js">
+  </script>
+ </head>
+ <body>
+  <div id="root">
+  </div>
+ </body>
+</html>
